@@ -2,7 +2,7 @@ namespace PLO._3sem.lab1;
 
 public class Inventory
 {
-    private readonly Dictionary<string, Product> _products = new();
+    private Dictionary<string, Product> _products = new();
 
     public void AddProduct(Product product)
     {

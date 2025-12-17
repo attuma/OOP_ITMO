@@ -2,9 +2,9 @@ namespace PLO._3sem.lab1;
 
 public class Menu
 {
-    private readonly Vend _vend;
-    private readonly Inventory _inventory;
-    private readonly Admin _admin = new Admin();
+    private Vend _vend;
+    private Inventory _inventory;
+    private Admin _admin = new Admin();
 
     public Menu(Vend vend, Inventory inventory)
     {

@@ -1,6 +1,6 @@
 namespace PLO._3sem.lab1;
 
-public class Program
+public class Lab1
 {
     public static void Main()
     {

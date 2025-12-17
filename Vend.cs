@@ -4,7 +4,7 @@ public class Vend
 {
     private int _balance;
     private int _bank; 
-    private static readonly Random Chance = new Random();
+    private Random Chance = new Random();
 
     public int Balance => _balance;
 
